@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/icon.svg" alt="param-panel icon" width="72" height="72" />
+</p>
+
 # Param Panel · 参数调节面板
 
 > 当 AI 要问"你想要多强 / 几成 / 什么风格"时，别让它打一行字问你——让它弹一个面板：**先勾选要调的参数，再拖动进度条或输入精确数值，右边产品实时变**，你自己挑出最舒服的那个，再让它继续干活。
